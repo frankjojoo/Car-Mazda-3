@@ -1,7 +1,7 @@
 {
-  "version": "10.6",
-  "versionCode": 80,
-  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v10.6.apk",
+  "version": "10.7",
+  "versionCode": 81,
+  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v10.7.apk",
   "size": 6658243,
-  "notes": "• แก้แกน (z, x) ของถนน 3D บนเอนจินกล้องแท้ La/r เรียบร้อย — ไม่ขวางจอแล้ว Perspective เป๊ะเดียวกับถนน 2D ทั้งมุมเฉียง 3/4, ท้ายตรง และแบ่งหน้าจอ (5 เลนกว้าง 3.9 เมตร)\n• พื้นหลังหน้าแรก Dark Studio Showroom สไตล์ Tesla พร้อมเงาสะท้อนตัวรถจริงบนพื้น (หมุน 360° เงาหมุนตาม) และเงาตกกระทบใต้ล้อ"
+  "notes": "• เอาเงาวงกลมสีดำใต้ล้อหน้าออกแล้ว เหลือเฉพาะเงาสะท้อนตัวรถจริงบนพื้นสตูดิโอเนียนๆ\n• ขยับรถหน้าแรกลงมาชิดบาร์ล่างขึ้นอีกพอดีสายตา ไม่เว้นช่องว่างเยอะแล้ว\n• แก้พื้นถนน 3D ขาดเป็นสีดำด้านล่าง — แยกพื้นแอสฟัลต์ทีละเลน + ซอยระยะใกล้ละเอียด เต็มจอลงถึงขอบล่างบาร์แน่นอน"
 }
