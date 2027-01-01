@@ -1,7 +1,7 @@
 {
-  "version": "10.2",
-  "versionCode": 76,
-  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v10.2.apk",
+  "version": "10.3",
+  "versionCode": 77,
+  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v10.3.apk",
   "size": 6658243,
-  "notes": "• ลบวงล้อเข็มทิศสีฟ้าใต้รถ (N/NW/W/SW/S + ขีดองศา) ออกจาก a/x.smali ถาวร 100% ทั้งหน้าหลักและแบ่งจอ\n• ซ่อนแถบ Notification ด้านบนอัตโนมัติเวลาเปิดหน้าต่างตั้งค่าและหน้าต่างอัปเดต (Immersive Fullscreen)"
+  "notes": "• สร้างถนน 3D ใหม่หมดบนเอนจินกล้อง 3 มิติแท้เดียวกับถนน 2D (La/r) — Perspective เป๊ะ 100% ทั้งมุมเฉียง 3/4, ท้ายตรง และแบ่งหน้าจอ\n• ขยายความกว้างเลนเป็น 3.9 เมตร (5 เลนกว้างเต็มสัดส่วนรถ) พร้อมพื้นแอสฟัลต์เข้มเนียน + ขอบแบริเออร์คอนกรีต 3 มิติ"
 }
