@@ -1,7 +1,7 @@
 {
-  "version": "11.0",
-  "versionCode": 84,
-  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v11.0.apk",
+  "version": "11.1",
+  "versionCode": 85,
+  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v11.1.apk",
   "size": 6658243,
-  "notes": "• ปรับพื้นถนน 3D ใหม่เป็นแผ่นเดียวต่อเนื่องพร้อม LinearGradient ไล่สีเนียนกริบ ไม่มีรอยต่อแนวนอนแล้ว เต็มจอถึงขอบล่าง\n• ปรับถนน 3D เป็น 3 เลนกว้าง (ตัดเลนซ้ายสุดกับขวาสุดออก) Perspective เป๊ะทั้งมุมเฉียง 3/4, ท้ายตรง และแบ่งหน้าจอ"
+  "notes": "• ขยับตัวรถหน้าแรกตอนจอดลงมาใกล้บาร์ล่างจริงด้วย setTranslationY (+15% ไม่โดนตัดขอบล่าง) พร้อมเงาสะท้อนเนียนๆ\n• เพิ่มพื้นหลังไล่เฉดสีโทนมืด (Dark Studio Midnight Gradient + แสงขอบฟ้าอ่อนๆ) เวลาขับรถ ไม่ดำสนิทแล้ว"
 }
