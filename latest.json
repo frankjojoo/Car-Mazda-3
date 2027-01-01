@@ -1,7 +1,7 @@
 {
-  "version": "11.1",
-  "versionCode": 85,
-  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v11.1.apk",
+  "version": "11.2",
+  "versionCode": 86,
+  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v11.2.apk",
   "size": 6658243,
-  "notes": "• ขยับตัวรถหน้าแรกตอนจอดลงมาใกล้บาร์ล่างจริงด้วย setTranslationY (+15% ไม่โดนตัดขอบล่าง) พร้อมเงาสะท้อนเนียนๆ\n• เพิ่มพื้นหลังไล่เฉดสีโทนมืด (Dark Studio Midnight Gradient + แสงขอบฟ้าอ่อนๆ) เวลาขับรถ ไม่ดำสนิทแล้ว"
+  "notes": "• แก้ปุ่มตรวจหาอัปเดตให้เช็คผ่าน GitHub Contents API แบบเรียลไทม์ (0 วินาที ไม่ติดแคช 5 นาทีของ raw CDN แล้ว)\n• รวมปรับปรุงจาก v11.1: ขยับรถหน้าแรกลงใกล้บาร์ล่าง + พื้นหลังไล่เฉดโทนมืดตอนขับรถ"
 }
