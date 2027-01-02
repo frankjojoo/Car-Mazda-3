@@ -1,7 +1,7 @@
 {
-  "version": "11.4",
-  "versionCode": 88,
-  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v11.4.apk",
+  "version": "11.5",
+  "versionCode": 89,
+  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v11.5.apk",
   "size": 6662339,
-  "notes": "• ขยายขนาดตัวรถมุมมองท้ายตรงให้ใหญ่และใกล้ขึ้น (scale 0.76 → 0.87) พร้อมบาลานซ์ความสูงเหนือบาร์ล่างให้พอดี\n• คงถนน 3D สีเทา-เงินไร้รอยต่อ + เมือง 3D โมเดลตึกจริงวนลูปครบจาก v11.3"
+  "notes": "• ปรับล้อรถตอนขับให้หมุนแบบนุ่มนวลคงที่ (175°/วิ) ก้านแม็กซ์คมชัด มองเห็นล้อหมุนเนียนๆ ไม่เร็วกระพริบแล้ว\n• รวมทุกฟีเจอร์ครบ: ถนน 3D สีเทา-เงินไร้รอยต่อ 3 เลน + เมือง 3D โมเดลตึกจริงวนลูป + ขยายรถท้ายตรง"
 }
