@@ -1,7 +1,7 @@
 {
-  "version": "11.3",
-  "versionCode": 87,
-  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v11.3.apk",
+  "version": "11.4",
+  "versionCode": 88,
+  "apk_url": "https://raw.githubusercontent.com/frankjojoo/Car-Mazda-3/main/releases/car-launcher-mazda3-v11.4.apk",
   "size": 6662339,
-  "notes": "• ถนน 3D สีเทา-เงินคลีนๆ เงาสะท้อนกลางถนนแบบในภาพ ผืนเดียวยาวไร้รอยต่อ 3 เลนกว้าง\n• เมือง 3D สร้างเป็นโมเดลกล่องตึก 3 มิติแท้ (Architectural Clay) วนลูปติดขอบถนนซ้าย-ขวา พร้อมทางเท้า เงาฐานตึก ช่องเว้า และตึกไกลตรงเส้นตัดขอบถนน (ไม่มีท้องฟ้า) ซิงค์มุมมองเป๊ะผ่านกล้องแท้ La/r"
+  "notes": "• ขยายขนาดตัวรถมุมมองท้ายตรงให้ใหญ่และใกล้ขึ้น (scale 0.76 → 0.87) พร้อมบาลานซ์ความสูงเหนือบาร์ล่างให้พอดี\n• คงถนน 3D สีเทา-เงินไร้รอยต่อ + เมือง 3D โมเดลตึกจริงวนลูปครบจาก v11.3"
 }
